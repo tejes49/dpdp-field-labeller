@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.class
+*.jar
+.venv/
+.env
+training/fields.json
+training/net.pt
+training/*_*/

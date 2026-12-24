@@ -1,0 +1,29 @@
+{
+ "model_type": "char-cnn-field-labeller",
+ "labels": [
+  "NONE",
+  "AADHAAR",
+  "PAN",
+  "GSTIN",
+  "UPI",
+  "PHONE",
+  "EMAIL",
+  "NAME",
+  "ADDRESS",
+  "DOB",
+  "BANK_ACCOUNT",
+  "CARD",
+  "GOVT_ID",
+  "HEALTH",
+  "BIOMETRIC",
+  "DEMOGRAPHIC",
+  "ONLINE_ID"
+ ],
+ "alphabet": "abcdefghijklmnopqrstuvwxyz0123456789 |",
+ "max_length": 72,
+ "padding_id": 0,
+ "first_character_id": 1,
+ "input": "chars",
+ "output": "probabilities",
+ "model_threshold": 0.6
+}

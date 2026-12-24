@@ -1,0 +1,362 @@
+EmployeeTransfer.employee_name	employee name|employee transfer	NAME	0.9702	model
+EmployeePerformanceFeedback.reviewer_designation	reviewer designation|employee performance feedback	NONE	0.8859	model
+TrainingProgram.contact_number	contact number|training program	PHONE	0.9734	model
+LeavePolicyAssignment.assignment_based_on	assignment based on|leave policy assignment	NONE	0.9405	model
+TrainingFeedback.trainer_name	trainer name|training feedback	NAME	0.9507	model
+AppraisalTemplateGoal.per_weightage	per weightage|appraisal template goal	NONE	0.8372	model
+AppointmentLetterTemplate.template_name	template name|appointment letter template	NONE	0.9354	model
+SalarySlip.bank_account_no	bank account no|salary slip	BANK_ACCOUNT	0.9921	model
+ifsc_code	ifsc code	BANK_ACCOUNT	0.9833	model
+EmployeeRequest.blood_group	blood group|employee request	HEALTH	0.9908	model
+HRSettings.sender_email	sender email|hr settings	EMAIL	0.9756	model
+TrainingEvent.trainer_name	trainer name|training event	NAME	0.9481	model
+TrainingResult.employee_emails	employee emails|training result	EMAIL	0.9846	model
+EmployeeBoardingActivity.disabled	disabled|employee boarding activity	NONE	0.9087	model
+EmployeePromotion.terms	terms|employee promotion	NONE	0.9184	model
+AdditionalSalary.amended_from	amended from|additional salary	NONE	0.7785	model
+TravelItinerary.mode_of_travel	mode of travel|travel itinerary	NONE	0.8666	model
+LeaveControlPanel.from_date	from date|leave control panel	NONE	0.9480	model
+LeaveLedgerEntry.amended_from	amended from|leave ledger entry	NONE	0.8174	model
+ExitInterview.department	department|exit interview	NONE	0.9578	model
+Appraisal.end_date	end date|appraisal	NONE	0.9297	model
+SalaryWithholdingCycle.from_date	from date|salary withholding cycle	NONE	0.9354	model
+GSTReturnExport.company_gstin	company gstin|gst return export	GSTIN	0.9096	model
+e-InvoiceLog.signed_qr_code	signed qr code|e invoice log	NONE	0.7906	model
+GSTSettings.gstin_status_refresh_interval	gstin status refresh interval|gst settings	NONE	0.9374	model
+ecommerce_gstin	ecommerce gstin	GSTIN	0.9388	model
+ship_to_address_display	ship to address display	ADDRESS	0.9713	model
+bill_from_gstin	bill from gstin	GSTIN	0.7993	model
+GSTRImportLog.gstin	gstin|gstr import log	GSTIN	0.9819	model
+section_break_addresses_contact	section break addresses contact	NONE	0.9068	model
+BillofEntry.tax_category	tax category|billof entry	NONE	0.7691	model
+GSTSettings.e_invoice_from_pi_applicable_from	e invoice from pi applicable from|gst settings	NONE	0.8936	model
+GSTReturnLog.raw_gov_data	raw gov data|gst return log	NONE	0.7532	model
+tax_details_section	tax details section	NONE	0.8399	model
+GSTAccount.cgst_account	cgst account|gst account	NONE	0.2664	rules
+Facility.name	name|facility	NONE	0.8477	model
+ChargeItem.quantity	quantity|charge item	NONE	0.9601	model
+ProductKnowledge.names	names|product knowledge	NONE	0.9451	model
+DeliveryOrder.patient_invoice	patient invoice|delivery order	NONE	0.7258	model
+Referral.assignees	assignees|referral	NONE	0.4940	rules
+Patient.gender	gender|patient	DEMOGRAPHIC	0.9827	model
+Facility.middleware_address	middleware address|facility	ADDRESS	0.6423	model
+DeviceEncounterHistory.device	device|device encounter history	NONE	0.7026	model
+Availability.tokens_per_slot	tokens per slot|availability	NONE	0.9704	model
+Specimen.received_time	received time|specimen	NONE	0.8835	model
+Specimen.collection	collection|specimen	NONE	0.8978	model
+ChargeItemDefinition.tags_data	tags data|charge item definition	NONE	0.8369	model
+Action.performable	performable|action	NONE	0.8766	model
+Availability.slot_type	slot type|availability	NONE	0.9469	model
+UserSearchResponseContent.aadhaarNumber	aadhaar number|user search response content	AADHAAR	0.9775	model
+ApplicationIndex.regionName	region name|application index	NONE	0.8922	model
+Floor.exitWidthDoor	exit width door|floor	NONE	0.8629	model
+UserT.altContactNumber	alt contact number|user t	PHONE	0.9818	model
+ComputedFieldHelper.postAggrTheoryName	post aggr theory name|computed field helper	NONE	0.4059	rules
+WorkflowConfig.assignedOnly	assigned only|workflow config	NONE	0.8672	model
+CreateEndpointStream.commonAPIErrorMessage	common api error message|create endpoint stream	NONE	0.9338	model
+BankAdviceReportAction.accountNumber	account number|bank advice report action	BANK_ACCOUNT	0.9730	model
+EgBilldetails.functionname	functionname|eg billdetails	NONE	0.8917	model
+Chat.assigned_to	assigned to|chat	NONE	0.6654	model
+EgDeathSpouse.fullName	full name|eg death spouse	NAME	0.9581	model
+PreApprovedVoucherAction.methodName	method name|pre approved voucher action	NONE	0.9311	model
+Configuration.covaHealthRecordTopic	cova health record topic|configuration	NONE	0.9420	model
+UserSearchCriteria.alternatemobilenumber	alternatemobilenumber|user search criteria	PHONE	0.9340	model
+ErrorDetail.errorMessage	error message|error detail	NONE	0.9217	model
+AccountDetailKey.groupID	group id|account detail key	NONE	0.9162	model
+UserSearch.fatherOrHusbandName	father or husband name|user search	NAME	0.9603	model
+OldPropertyCriteria.mobileNumber	mobile number|old property criteria	PHONE	0.9677	model
+Bankbranch.branchphone	branchphone|bankbranch	NONE	0.8204	model
+Session.exitPage	exit page|session	NONE	0.9349	model
+FSMConfiguration.applicationNoIdgenName	application no idgen name|fsm configuration	NONE	0.8365	model
+StorageService.filenameLength	filename length|storage service	NONE	0.9619	model
+DcrSvgGenerator.outputStyleName	output style name|dcr svg generator	NONE	0.9213	model
+User.alternatemobilenumber	alternatemobilenumber|user	PHONE	0.9342	model
+BudgetAppropriationReportAction.deptName	dept name|budget appropriation report action	NONE	0.9524	model
+FatherApplicant.userName	user name|father applicant	ONLINE_ID	0.9679	model
+ChequeRemittanceAction.receiptBeanList	receipt bean list|cheque remittance action	NONE	0.9539	model
+ReceiptDetail.functionIdDetail	function id detail|receipt detail	NONE	0.8774	model
+DishonoredCheque.instrumentMode	instrument mode|dishonored cheque	NONE	0.9144	model
+ReceiptRequestV2.tenantId	tenant id|receipt request v2	NONE	0.9472	model
+BankRemittanceAction.paramList	param list|bank remittance action	NONE	0.8210	model
+AjaxWorkFlowAction.departmentRule	department rule|ajax work flow action	NONE	0.9285	model
+JobStep.userTaskClass	user task class|job step	NONE	0.9184	model
+MutationBillingSlabSearchCriteria.marketValue	market value|mutation billing slab search criteria	NONE	0.4487	rules
+OnlineReceiptAction.overrideAccountHeads	override account heads|online receipt action	NONE	0.9304	model
+BillReceiptInfoReq.billReceiptInfo	bill receipt info|bill receipt info req	NONE	0.9138	model
+SearchReceiptAction.target	target|search receipt action	NONE	0.9472	model
+CChartOfAccounts.glcode	glcode|c chart of accounts	NONE	0.8292	model
+InstrumentQueueRepository.completedTopic	completed topic|instrument queue repository	NONE	0.9447	model
+ReportService.financialYearDAO	financial year dao|report service	NONE	0.8763	model
+Response.timestamp	timestamp|response	NONE	0.9062	model
+UinDocumentHistory.docName	doc name|uin document history	NONE	0.9541	model
+UinDocumentDraft.docName	doc name|uin document draft	NONE	0.9517	model
+ShareableAttribute.attributeName	attribute name|shareable attribute	NONE	0.9570	model
+JWTSignature.dataToSign	data to sign|jwt signature	NONE	0.9044	model
+IdRepoAppException.operation	operation|id repo app exception	NONE	0.9283	model
+DataShareUtil.httpProtocol	http protocol|data share util	NONE	0.9319	model
+AuthorizedRoles.postidrepo	postidrepo|authorized roles	NONE	0.5985	rules
+DocumentPK.doccatCode	doccat code|document pk	NONE	0.6115	model
+DiagnosticReportConverter.makeDiagnosticComposition	make diagnostic composition|diagnostic report converter	NONE	0.9011	model
+Patient.dayOfBirth	day of birth|patient	DOB	0.9582	model
+InitV3.abhaAddress	abha address|init v3	HEALTH	0.9626	model
+PatientAddress.district	district|patient address	ADDRESS	0.9890	model
+ProfileLocation.longitude	longitude|profile location	ADDRESS	0.9826	model
+HIPV3Client.getPatientCareContextsPath	get patient care contexts path|hipv3 client	NONE	0.9480	model
+Immunization.bundleType	bundle type|immunization	NONE	0.9468	model
+WellnessRecord.careContextReference	care context reference|wellness record	NONE	0.9310	model
+DeepLinking.notification	notification|deep linking	NONE	0.9587	model
+ConsentDetail.purpose	purpose|consent detail	NONE	0.9114	model
+CarePlanResource.description	description|care plan resource	NONE	0.9465	model
+EgBirthFather.aadharno	aadharno|eg birth father	AADHAAR	0.9662	model
+PAN.pan_status	pan status|pan	NONE	0.8873	model
+PaymentInfoCard.cvvNumber	cvv number|payment info card	CARD	0.9663	model
+GSTCredential.session_ip	session ip|gst credential	ONLINE_ID	0.9106	model
+ReligionRepository.religionQueryBuilder	religion query builder|religion repository	NONE	0.9288	model
+Applicant.photo	photo|applicant	BIOMETRIC	0.9893	model
+Applicant.bloodGroup	blood group|applicant	HEALTH	0.9900	model
+PatientResource.birthDate	birth date|patient resource	DOB	0.9727	model
+Applicant.dob	dob|applicant	DOB	0.9887	model
+AutoReconcile.accountnumber	accountnumber|auto reconcile	BANK_ACCOUNT	0.9846	model
+BankDetailsChangeRequest.iban	iban|bank details change request	BANK_ACCOUNT	0.9882	model
+ConceptName.shortName	short name|concept name	NONE	0.9034	model
+Note.noteTypeName	note type name|note	NONE	0.9452	model
+BahmniAddress.address1	address1|bahmni address	ADDRESS	0.9525	model
+Stock.stockLocationName	stock location name|stock	NONE	0.8817	model
+LabResultPersister.patientMatchingAlgorithmClassName	patient matching algorithm class name|lab result persister	NONE	0.9410	model
+ConceptSetRow.shortName	short name|concept set row	NONE	0.9085	model
+BahmniConfig.appName	app name|bahmni config	NONE	0.9283	model
+OpenElisTestDetail.panelUuid	panel uuid|open elis test detail	NONE	0.6737	model
+PersonNameSearchController.namesDao	names dao|person name search controller	NONE	0.8728	model
+LabOrderResult.panelUuid	panel uuid|lab order result	NONE	0.7992	model
+Patient.village	village|patient	ADDRESS	0.9888	model
+LabOrderResult.preferredPanelName	preferred panel name|lab order result	NONE	0.9024	model
+EntityMappingType.entity2Type	entity2 type|entity mapping type	NONE	0.9086	model
+Document.voided	voided|document	NONE	0.8840	model
+ReferenceTermPersister.userContext	user context|reference term persister	NONE	0.7785	model
+PatientDocumentService.log	log|patient document service	NONE	0.8806	model
+TabularLabOrderResults.maxNormal	max normal|tabular lab order results	NONE	0.9799	model
+JSSMigrator.numberOfMigrationThreads	number of migration threads|jss migrator	NONE	0.9501	model
+BahmniObservation.groupMembers	group members|bahmni observation	NONE	0.9435	model
+BOM.operating_cost_per_bom_quantity	operating cost per bom quantity|bom	NONE	0.9131	model
+Opportunity.sales_stage	sales stage|opportunity	NONE	0.9481	model
+SalesInvoice.shipping_contact_email	shipping contact email|sales invoice	EMAIL	0.9352	model
+EmployeeGroup.employee_group_name	employee group name|employee group	NONE	0.9333	model
+SupplierQuotation.shipping_address	shipping address|supplier quotation	ADDRESS	0.9885	model
+Warehouse.mobile_no	mobile no|warehouse	PHONE	0.9628	model
+CostCenterAllocationPercentage.percentage	percentage|cost center allocation percentage	NONE	0.9075	model
+QualityInspectionParameterGroup.group_name	group name|quality inspection parameter group	NONE	0.9670	model
+Workstation.workstation_name	workstation name|workstation	NONE	0.5781	rules
+MaintenanceVisit.contact_mobile	contact mobile|maintenance visit	PHONE	0.9916	model
+TermsandConditions.selling	selling|termsand conditions	NONE	0.8421	model
+POSInvoice.party_account_currency	party account currency|pos invoice	NONE	0.9297	model
+StockEntry.naming_series	naming series|stock entry	NONE	0.8657	model
+PackingSlip.net_weight_uom	net weight uom|packing slip	NONE	0.8103	model
+DeliveryStop.estimated_arrival	estimated arrival|delivery stop	NONE	0.8267	model
+BuyingSettings.allow_negative_rates_for_items	allow negative rates for items|buying settings	NONE	0.9483	model
+Employee.scheduled_confirmation_date	scheduled confirmation date|employee	NONE	0.9491	model
+User.maskedPhone	masked phone|user	PHONE	0.9744	model
+OrganisationType.displayName	display name|organisation type	NONE	0.9428	model
+Role.roleGroupId	role group id|role	NONE	0.9488	model
+ACTORS.actorName	actor name|actors	NAME	0.9225	model
+OrganisationType.flagNameList	flag name list|organisation type	NONE	0.9097	model
+Context.env	env|context	NONE	0.7657	model
+Params.resmsgid	resmsgid|params	NONE	0.8913	model
+Base64Util.tail	tail|base64 util	NONE	0.5733	rules
+ACTORS.actorClass	actor class|actors	NONE	0.8989	model
+UserMergeController.userMergeActor	user merge actor|user merge controller	NONE	0.8419	model
+BulkUploadProcessTask.failureResult	failure result|bulk upload process task	NONE	0.9326	model
+TelemetryV3.msgid	msgid|telemetry v3	NONE	0.7951	model
+SearchRequest.riderName	rider name|search request	NAME	0.9655	model
+StclMembership.addressState	address state|stcl membership	ADDRESS	0.9918	model
+Ride.vehicleAge	vehicle age|ride	NONE	0.9205	model
+VehiclePermit.nameOfPermitHolder	name of permit holder|vehicle permit	NAME	0.7636	model
+FleetBookingInformation.serviceName	service name|fleet booking information	NONE	0.9516	model
+StclMembership.addressStreetAddress2	address street address2|stcl membership	ADDRESS	0.9904	model
+PayoutRequest.cashMarkedByName	cash marked by name|payout request	NAME	0.9502	model
+RCValidationRules.maxVehicleAge	max vehicle age|rc validation rules	NONE	0.9637	model
+MerchantServiceUsageConfig.getExophone	get exophone|merchant service usage config	PHONE	0.5550	rules
+StclMembership.addressStreetAddress1	address street address1|stcl membership	ADDRESS	0.9908	model
+DriverLicense.licenseExpiry	license expiry|driver license	NONE	0.9391	model
+TransporterConfig.authPhoneNumberCountWindow2	auth phone number count window2|transporter config	NONE	0.9049	model
+FleetRouteAssociation.fleetOwnerId	fleet owner id|fleet route association	NONE	0.9222	model
+TransporterConfig.thresholdCancellationScore	threshold cancellation score|transporter config	NONE	0.9600	model
+Merchant.kaptureDisposition	kapture disposition|merchant	NONE	0.8609	model
+AssetRelease.sourceRef	source ref|asset release	NONE	0.9310	model
+MetaWebhookConfig.createdAt	created at|meta webhook config	NONE	0.9225	model
+MerchantPaymentMethod.collectedBy	collected by|merchant payment method	NONE	0.9407	model
+Merchant.headCount	head count|merchant	NONE	0.9617	model
+ExportCSVFieldExtractor.addressLevelTypes	address level types|export csv field extractor	NONE	0.9709	model
+GroupPrivilegeContract.subjectTypeName	subject type name|group privilege contract	NONE	0.9554	model
+StorageService.bucketName	bucket name|storage service	NONE	0.9386	model
+VirtualCatchment.addressLevel	address level|virtual catchment	NONE	0.9383	model
+EncounterTypeContractWeb.encounterEligibilityCheckRule	encounter eligibility check rule|encounter type contract web	NONE	0.9550	model
+NextTrigger.contactId	contact id|next trigger	NONE	0.9259	model
+RuleEnum.ruleName	rule name|rule enum	NONE	0.9198	model
+GroupDashboardBundleContract.groupName	group name|group dashboard bundle contract	NONE	0.9705	model
+SearchSubjectEnrolledProgram.operationalProgramName	operational program name|search subject enrolled program	NONE	0.8130	model
+CustomSearchFields.subjectTypeName	subject type name|custom search fields	NONE	0.9437	model
+ETLContract.schemaName	schema name|etl contract	NONE	0.9063	model
+SubjectTypeContract.lastNameOptional	last name optional|subject type contract	NONE	0.9284	model
+ConceptModelContract.lowNormal	low normal|concept model contract	NONE	0.9389	model
+EncounterWriter.encounterUploadMode	encounter upload mode|encounter writer	NONE	0.8826	model
+Concept.searchScope	search scope|concept	NONE	0.9295	model
+SubjectMigration.individual	individual|subject migration	NONE	0.6479	model
+UserGroup.group	group|user group	NONE	0.9232	model
+CatchmentContract.locationIds	location ids|catchment contract	NONE	0.9298	model
+SnapshotEnabledOrg.mediaDirectory	media directory|snapshot enabled org	HEALTH	0.6578	model
+DriverPanCard.panCardNumber	pan card number|driver pan card	PAN	0.9745	model
+PayoutRequest.customerVpa	customer vpa|payout request	UPI	0.9738	model
+DriverSSN.ssn	ssn|driver ssn	GOVT_ID	0.9837	model
+BookingLocation.lon	lon|booking location	ADDRESS	0.9787	model
+PassType.photoReUploadTimeLimit	photo re upload time limit|pass type	NONE	0.9440	model
+TransporterConfig.fleetUpiPayoutEnabled	fleet upi payout enabled|transporter config	NONE	0.9491	model
+DriverInformation.aadhaarVerified	aadhaar verified|driver information	NONE	0.9069	model
+Organisation.usernameSuffix	username suffix|organisation	NONE	0.6926	model
+TransporterConfig.allowDuplicatePan	allow duplicate pan|transporter config	NONE	0.9458	model
+DrugPrescription.drug_name	drug name|drug prescription	NONE	0.8820	model
+SampleCollection.patient_name	patient name|sample collection	NAME	0.9620	model
+PatientEncounter.patient_age	patient age|patient encounter	DOB	0.9846	model
+NursingTask.reference_name	reference name|nursing task	NONE	0.9510	model
+PatientInsuranceCoverage.birth_date	birth date|patient insurance coverage	DOB	0.9733	model
+InsurancePayor.insurance_payor_name	insurance payor name|insurance payor	NONE	0.6395	model
+MedicationAdministration.order_name	order name|medication administration	NONE	0.8785	model
+Medication.default_prescription_dosage	default prescription dosage|medication	NONE	0.9676	model
+HealthcareSettings.employee_name_and_designation_in_print	employee name and designation in print|healthcare settings	NONE	0.8506	model
+ObservationSampleCollection.reference_docname	reference docname|observation sample collection	NONE	0.9573	model
+HealthcarePractitioner.primary_address	primary address|healthcare practitioner	ADDRESS	0.9722	model
+InsuranceClaimCoverage.insurance_coverage	insurance coverage|insurance claim coverage	NONE	0.9401	model
+ProcedurePrescription.procedure_name	procedure name|procedure prescription	NONE	0.9444	model
+ABDMRequest.request_name	request name|abdm request	NONE	0.8754	model
+CodeValue.official_url	official url|code value	NONE	0.5103	rules
+HealthcarePractitioner.supplier	supplier|healthcare practitioner	NONE	0.9548	model
+InpatientRecord.discharge_nursing_checklist_template	discharge nursing checklist template|inpatient record	NONE	0.8964	model
+ObservationTemplate.item_code	item code|observation template	NONE	0.9251	model
+InpatientMedicationEntry.update_stock	update stock|inpatient medication entry	NONE	0.9344	model
+TherapyPlan.total_sessions_completed	total sessions completed|therapy plan	NONE	0.9067	model
+Student.dob	dob|student	DOB	0.9838	model
+StateContext.entityName	entity name|state context	NONE	0.9519	model
+DatabaseProvider.uuidPropertyName	uuid property name|database provider	NONE	0.8974	model
+GenericConfiguration.indexQueueCapacity	index queue capacity|generic configuration	NONE	0.9450	model
+SignatureV2Service.healthCheckUrl	health check url|signature v2 service	NONE	0.9484	model
+Entity.signatureValue	signature value|entity	NONE	0.9625	model
+CreateEntityMessage.skipSignature	skip signature|create entity message	NONE	0.9407	model
+PluginRequestMessage.policyName	policy name|plugin request message	NONE	0.9304	model
+Student.address	address|student	ADDRESS	0.9699	model
+address.pincode	pincode|address	ADDRESS	0.9858	model
+Attestation.emailId	email id|attestation	EMAIL	0.9819	model
+Claim.requestorName	requestor name|claim	NONE	0.8793	model
+Institute.adminMobile	admin mobile|institute	PHONE	0.9731	model
+Institute.instituteName	institute name|institute	NONE	0.8721	model
+ReadConfigurator.includeEncryptedProp	include encrypted prop|read configurator	NONE	0.9304	model
+OSSchemaConfiguration.certificateTemplates	certificate templates|os schema configuration	NONE	0.9318	model
+PluginRequestMessage.userId	user id|plugin request message	NONE	0.9311	model
+RegistryUtilsController.gson	gson|registry utils controller	NONE	0.4558	rules
+IdGeneration.idRequests	id requests|id generation	NONE	0.9054	model
+Audit.applicationName	application name|audit	NONE	0.8510	model
+RegistrationMeta.geoLatitudeLoc	geo latitude loc|registration meta	ADDRESS	0.9625	model
+FileSignature.signature	signature|file signature	NONE	0.9607	model
+ReRegistrationController.primaryStage	primary stage|re registration controller	NONE	0.9400	model
+LocationHierarchyId.hierarchyLevelName	hierarchy level name|location hierarchy id	NONE	0.9131	model
+Template.moduleName	module name|template	NONE	0.9368	model
+Registration.supervisorBiometrics	supervisor biometrics|registration	BIOMETRIC	0.9823	model
+Biometrics.modalityName	modality name|biometrics	NONE	0.9688	model
+PublicKeyUpload.machineName	machine name|public key upload	NONE	0.9402	model
+Iris.irisType	iris type|iris	NONE	0.8643	model
+BiometricAttribute.biometricTypeCode	biometric type code|biometric attribute	NONE	0.8981	model
+Machine.macAddress	mac address|machine	ONLINE_ID	0.9850	model
+PreRegistrationList.id	id|pre registration list	NONE	0.9599	model
+MasterRegistrationCenterDevice.regCenterId	reg center id|master registration center device	NONE	0.9072	model
+DropDownFxControl.validation	validation|drop down fx control	NONE	0.9604	model
+AuthenticationValidator.userId	user id|authentication validator	NONE	0.9362	model
+TextFieldFxControl.transliteration	transliteration|text field fx control	NONE	0.9522	model
+Biometrics.numOfRetries	num of retries|biometrics	NONE	0.9624	model
+MutualFundHolding.all_holders_signed	all holders signed|mutual fund holding	NONE	0.7499	model
+BorrowerKYC.name_on_record	name on record|borrower kyc	NAME	0.8935	model
+LoanPartnerShareable.partner_loan_amount_percentage	partner loan amount percentage|loan partner shareable	NONE	0.9461	model
+LoanPartnerShareable.minimum_partner_loan_amount_percentage	minimum partner loan amount percentage|loan partner shareable	NONE	0.9276	model
+LoanLead.email	email|loan lead	EMAIL	0.9839	model
+DecisionStrategy.strategy_name	strategy name|decision strategy	NONE	0.8853	model
+LoanApplication.applicant_phone_number	applicant phone number|loan application	PHONE	0.9828	model
+ProposedPledge.loan_security_name	loan security name|proposed pledge	NONE	0.9594	model
+LoanSecurityShortfall.applicant_email	applicant email|loan security shortfall	EMAIL	0.9765	model
+LoanApplication.esign_reference	esign reference|loan application	NONE	0.9785	model
+LoanProduct.product_name	product name|loan product	NONE	0.9280	model
+LoanDecision.scorecard	scorecard|loan decision	NONE	0.9554	model
+CollectionCase.opened_on	opened on|collection case	NONE	0.9155	model
+LoanApplication.rate_of_interest	rate of interest|loan application	NONE	0.6506	model
+LoanRestructure.current_restructure_count	current restructure count|loan restructure	NONE	0.9307	model
+LoanDecision.applicant	applicant|loan decision	NONE	0.1043	rules
+FeePlan.student_name	student name|fee plan	NAME	0.9286	model
+PaymentRecord.address_line_1	address line 1|payment record	ADDRESS	0.9746	model
+AdmissionEligibilityRule.message	message|admission eligibility rule	NONE	0.9342	model
+Guardian.designation	designation|guardian	NONE	0.9159	model
+Student.middle_name	middle name|student	NAME	0.9684	model
+Guardian.mobile_number	mobile number|guardian	PHONE	0.9672	model
+GradeTemplateAssignmentWeight.assignment_type	assignment type|grade template assignment weight	NONE	0.9249	model
+AdmissionInterviewPanel.faculty_name	faculty name|admission interview panel	NONE	0.8155	model
+Course.hero_image	hero image|course	NONE	0.9477	model
+EducationSettings.school_college_name_abbreviation	school college name abbreviation|education settings	NONE	0.9064	model
+GradingScale.grading_scale_name	grading scale name|grading scale	NONE	0.9158	model
+FeeTerm.bill_every	bill every|fee term	NONE	0.8554	model
+StudentApplicant.eligibility_notes	eligibility notes|student applicant	DEMOGRAPHIC	0.7268	model
+EducationSettings.sales_order_transaction_date_fee_schedule	sales order transaction date fee schedule|education settings	NONE	0.9216	model
+Fees.include_payment	include payment|fees	NONE	0.9472	model
+BrowserDialogStepDefinition.page	page|browser dialog step definition	NONE	0.9488	model
+MultiLanguageStepDef.loginOptionsPage	login options page|multi language step def	NONE	0.9493	model
+LivenessCheckPage.contentSnapshotBeforeLanguageSwitch	content snapshot before language switch|liveness check page	NONE	0.9615	model
+LoginWithInjiStepDefinition.firstLinkCodeResponse	first link code response|login with inji step definition	NONE	0.9233	model
+VideoPreviewPage.scrollOption	scroll option|video preview page	NONE	0.8734	model
+LivenessCheckPage.slotRequestTimestamps	slot request timestamps|liveness check page	NONE	0.9512	model
+ParticipantController.bucketName	bucket name|participant controller	NONE	0.9385	model
+Organisation.additional_mobile	additional mobile|organisation	PHONE	0.9551	model
+NotificationTriggerConfig.subscriptionTableName	subscription table name|notification trigger config	NONE	0.9495	model
+NotificationTriggerConfig.notificationTriggersDisabled	notification triggers disabled|notification trigger config	NONE	0.9569	model
+ParticipantController.hcxInstanceName	hcx instance name|participant controller	NONE	0.8375	model
+address.village	village|address	ADDRESS	0.9892	model
+Organisation.scheme_code	scheme code|organisation	NONE	0.9382	model
+GenericConfiguration.participantPath	participant path|generic configuration	NONE	0.9674	model
+PreauthConfig.consumerParallelism	consumer parallelism|preauth config	NONE	0.8840	model
+GenericConfiguration.redisHost	redis host|generic configuration	NONE	0.9191	model
+ApplicationProperties.billAccDetailSeqName	bill acc detail seq name|application properties	NONE	0.9016	model
+CustomUser.name	name|custom user	NONE	0.6274	model
+RollOutDashboard.totalAmountOfElectricityBills	total amount of electricity bills|roll out dashboard	NONE	0.9263	model
+UserSearchByTenants.emailId	email id|user search by tenants	EMAIL	0.9849	model
+CollectionPayment.payerEmail	payer email|collection payment	EMAIL	0.9694	model
+User.permanentCity	permanent city|user	ADDRESS	0.9813	model
+Payu.firstname	firstname|payu	NAME	0.9513	model
+User.emailId	email id|user	EMAIL	0.9842	model
+User.correspondencePincode	correspondence pincode|user	ADDRESS	0.9843	model
+Address.district	district|address	ADDRESS	0.9889	model
+FuzzySearchCriteria.doorNo	door no|fuzzy search criteria	ADDRESS	0.9727	model
+ChallanConfiguration.pendingCollectionLink	pending collection link|challan configuration	NONE	0.9200	model
+BillDetail.voucherHeader	voucher header|bill detail	NONE	0.9310	model
+InvalidIDFormatException.customMsg	custom msg|invalid id format exception	NONE	0.9283	model
+Vendor.owner	owner|vendor	NONE	0.9397	model
+MasterDataService.mdmsEndpoint	mdms endpoint|master data service	NONE	0.9747	model
+DataSyncServiceUtil.signAppId	sign app id|data sync service util	NONE	0.9338	model
+DemographicView.dataCaptureLanguage	data capture language|demographic view	NONE	0.9436	model
+Email.ccEmail	cc email|email	EMAIL	0.9791	model
+NotificationUtil.emailResourseUrl	email resourse url|notification util	NONE	0.8263	model
+ClientPublickey.signingPublicKey	signing public key|client publickey	NONE	0.8507	model
+RegistrationProfile.yearOfBirth	year of birth|registration profile	DOB	0.9797	model
+ValidationUtil.phoneRegex	phone regex|validation util	NONE	0.9549	model
+Email.bccEmail	bcc email|email	EMAIL	0.9518	model
+DocumentMapping.attributeName	attribute name|document mapping	NONE	0.9437	model
+RequestWrapper.request	request|request wrapper	NONE	0.9063	model
+DataSyncServiceUtil.demographicResourceUrl	demographic resource url|data sync service util	NONE	0.8711	model
+DeleteApplication.deletedBy	deleted by|delete application	NONE	0.9062	model
+Holiday.holidayYear	holiday year|holiday	NONE	0.8675	model
+OtpTransaction.generatedDtimes	generated dtimes|otp transaction	NONE	0.9025	model
+customer.பெயர்		NONE	0.0000	unreadable
+customer.homeAddress.pinCode	pin code|home address|customer	ADDRESS	0.9781	model
+payload.customers[0].mobNo	mob no|customers|payload	PHONE	0.9852	model
+PANNumber	pan number	PAN	0.9689	model
+X-Forwarded-For	x forwarded for	ONLINE_ID	0.9738	model
+		NONE	0.0000	unreadable
+பெயர்		NONE	0.0000	unreadable
+a.b.c.d.emailID	email id|d|c	EMAIL	0.9827	model
+HTTPServerIPAddress	http server ip address	NONE	0.8200	model
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx	xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx	NONE	0.4864	rules
+user.IMEI2	imei2|user	ONLINE_ID	0.9679	model
+a.		NONE	0.0000	unreadable
+..x	x	NONE	0.8007	model
